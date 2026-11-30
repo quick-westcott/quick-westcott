@@ -19,3 +19,4 @@
 - 2026-11-27 · read the pump.fun docs
 - 2026-11-28 · read the pump.fun docs
 - 2026-11-29 · sketch the next tool
+- 2026-11-30 · reviewed the create flow
