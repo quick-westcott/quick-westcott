@@ -23,3 +23,4 @@
 - 2026-12-01 · sketch the next tool
 - 2026-12-02 · ponytail the funding flow
 - 2026-12-03 · reviewed the create flow
+- 2026-12-04 · ponytail the funding flow
